@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Environment
+.env
+token.json
+credentials.json
+
+# Logs
+*.log
+sync.log
+
+# OS
+.DS_Store
+
+# Lock files (optional - uncomment to track)
+# uv.lock
